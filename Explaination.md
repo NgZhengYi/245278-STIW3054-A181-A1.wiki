@@ -2,7 +2,8 @@
 ```html
 <h2><span class="mw-headline" id="Trivia">Trivia</span></h2>
 
-<table class="wikitable" border="1" cellpadding="2" cellspacing="0" style="font-size: 90%;">
+<table class="wikitable" border="1" cellpadding="2" cellspacing="0" 
+style="font-size: 90%;">
 <tbody><tr align="left">
 <th>Ibu negara
 </th>
